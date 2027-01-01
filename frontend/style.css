@@ -70,3 +70,12 @@ h2, #status{
     margin: 0 0 8px;
 }
 
+#status, span {
+    color :#919492
+}
+
+#grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
